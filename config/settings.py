@@ -1,0 +1,10 @@
+APP_NAME = "Felix Assistant"
+
+VOICE_RATE = 170
+VOICE_VOLUME = 1.0
+
+WAKE_WORD = "jarvis"
+
+ENABLE_WAKE_WORD = False
+
+ENABLE_AI_MODE = False
