@@ -31,6 +31,9 @@ def process_command(command):
     elif "open google" in command:
         open_google()
 
+    elif "resize screen" in command:
+        minimize_screen()
+
     elif "search for" in command:
         query = command.replace("search for", "").strip()
         if query:
