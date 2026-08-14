@@ -78,7 +78,7 @@ AI Assistant in Python/
 ### Step 1: Clone or Extract Project
 
 ```bash
-cd "c:\Users\PC\Desktop\Development\AI Assistant in Python"
+cd "c:\Users\PC\...\...\AI Assistant in Python"
 ```
 
 ### Step 2: Install Dependencies
@@ -372,7 +372,7 @@ pyttsx3==2.90
 
 ### 6. **Error Recovery and Graceful Degradation**
 
-**Learning:** Systems should continue operating despite partial failures.
+**Learning:** System continue operating despite partial failures.
 
 **Implementation:**
 ```python
@@ -443,7 +443,7 @@ if not command:
 
 **Learning:** Good documentation makes code understandable months later.
 
-**Documentation Created:**
+**This Documentation has:**
 - Clear module organization
 - Inline comments explaining logic
 - Test files demonstrating usage
@@ -709,38 +709,7 @@ def get_app_path(app_name):
 - Integration with TODO apps
 - Task creation and tracking
 
-### Implementation Roadmap
 
-```
-Q3 2026: Phase 1 (Core Improvements)
-├─ Wake word detection
-├─ Graceful shutdown handling
-└─ Command history & logging
-
-Q4 2026: Phase 2 (Intelligence)
-├─ NLP integration
-├─ AI-powered responses
-└─ Context awareness
-
-Q1 2027: Phase 3 (Extensibility)
-├─ Plugin system
-├─ Configuration files
-└─ Custom commands
-
-Q2 2027: Phase 4 (Advanced Features)
-├─ Multi-language support
-├─ Voice training
-├─ Smart home integration
-└─ ML-based learning
-
-Q3 2027: Phase 5 (Integration)
-├─ Calendar & email
-├─ Weather & news
-├─ Music control
-└─ Task management
-```
-
----
 
 ## Troubleshooting
 

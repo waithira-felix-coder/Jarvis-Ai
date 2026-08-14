@@ -13,7 +13,9 @@ def open_google():
     talk("Opening Google")
     webbrowser.open("https://www.google.com")
 
-
+def open_firefox():
+    print("Opening Firefox")
+    webbrowser.open("https://www.firefox.com")
 
 def search_google(query):
     query = query.strip()

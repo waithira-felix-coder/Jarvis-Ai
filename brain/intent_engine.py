@@ -30,6 +30,9 @@ def process_command(command):
 
     elif "open google" in command:
         open_google()
+    
+    elif "open firefox" in command:
+        open_firefox()
 
     elif "resize screen" in command:
         minimize_screen()

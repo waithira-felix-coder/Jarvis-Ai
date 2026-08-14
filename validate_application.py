@@ -167,12 +167,12 @@ def main():
     if passed == total:
         print("\n" + "=" * 60)
         print("✓ ALL TESTS PASSED - APPLICATION IS READY TO USE!")
-        print("=" * 60)
+        print("=" * 0)
         return 0
     else:
         print("\n" + "=" * 60)
         print("✗ SOME TESTS FAILED - PLEASE REVIEW ABOVE")
-        print("=" * 60)
+        print("="  * 60)
         return 1
 
 
